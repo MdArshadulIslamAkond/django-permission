@@ -1,0 +1,108 @@
+{% extends 'blogapp/base.html' %}
+{% load static %}
+
+{% block title %}Edit Category{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+
+      <div class="card">
+        <div class="card-header bg-primary text-white">
+          <h4 class="mb-0">Edit Category</h4>
+        </div>
+
+        <div class="card-body">
+
+          {% if messages %}
+            {% for message in messages %}
+              <div class="alert alert-{{ message.tags }} alert-dismissible fade show">
+                {{ message }}
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+              </div>
+            {% endfor %}
+          {% endif %}
+
+          <!-- IMPORTANT: enctype added -->
+          <form method="POST" enctype="multipart/form-data">
+            {% csrf_token %}
+
+            <!-- Category Name -->
+            <div class="mb-3">
+              <label for="id_name" class="form-label">Category Name</label>
+              <input
+                type="text"
+                class="form-control {% if form.name.errors %}is-invalid{% endif %}"
+                id="id_name"
+                name="name"
+                value="{{ form.instance.name|default:category.name }}"
+                required
+              >
+              {% if form.name.errors %}
+                <div class="invalid-feedback">{{ form.name.errors }}</div>
+              {% endif %}
+            </div>
+
+            <!-- Slug -->
+            <div class="mb-3">
+              <label for="id_slug" class="form-label">Slug</label>
+              <input
+                type="text"
+                class="form-control {% if form.slug.errors %}is-invalid{% endif %}"
+                id="id_slug"
+                name="slug"
+                value="{{ form.instance.slug|default:category.slug }}"
+                required
+              >
+              {% if form.slug.errors %}
+                <div class="invalid-feedback">{{ form.slug.errors }}</div>
+              {% endif %}
+            </div>
+
+            <!-- Image -->
+            <div class="mb-3">
+              <label for="id_image" class="form-label">Category Image</label>
+
+              {% if category.image %}
+                <div class="mb-2">
+                  <img
+                    src="{{ category.image.url }}"
+                    alt="{{ category.name }}"
+                    class="img-thumbnail"
+                    style="max-height: 150px;"
+                  >
+                </div>
+              {% endif %}
+
+              <input
+                type="file"
+                class="form-control {% if form.image.errors %}is-invalid{% endif %}"
+                id="id_image"
+                name="image"
+              >
+
+              {% if form.image.errors %}
+                <div class="invalid-feedback">{{ form.image.errors }}</div>
+              {% endif %}
+            </div>
+
+            <!-- Buttons -->
+            <div class="d-flex gap-2">
+              <button type="submit" class="btn btn-primary">
+                Update Category
+              </button>
+              <a href="#" class="btn btn-secondary">
+                Cancel
+              </a>
+            </div>
+
+          </form>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+{% endblock %}

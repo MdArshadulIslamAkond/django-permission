@@ -1,0 +1,118 @@
+[
+  {
+    "model": "blogapp.menulist",
+    "pk": 1,
+    "fields": {
+      "module_name": "Blog",
+      "menu_name": "Category List",
+      "menu_url": "/Category",
+      "menu_icon": "fi fi-rr-user",
+      "parent_id": 0,
+      "is_main_menu": true,
+      "is_sub_menu": false,
+      "created_at": "2024-06-10T12:00:00Z",
+      "updated_at": "2024-06-10T12:00:00Z",
+      "deleted_at": null,
+      "created_by": 1,
+      "is_active": true,
+      "deleted": false
+    }
+  }
+  ,
+  {
+    "model": "blogapp.menulist",
+    "pk": 2,
+    "fields": {
+      "module_name": "Blog",
+      "menu_name": "Category Create",
+      "menu_url": "/Category/create",
+      "menu_icon": "fi fi-rr-user",
+      "parent_id": 1,
+      "is_main_menu": false,
+      "is_sub_menu": true,
+      "created_at": "2024-06-10T12:00:00Z",
+      "updated_at": "2024-06-10T12:00:00Z",
+      "deleted_at": null,
+      "created_by": 1,
+      "is_active": true,
+      "deleted": false
+    }
+  },
+  {
+    "model": "blogapp.menulist",
+    "pk": 3,
+    "fields": {
+      "module_name": "Blog",
+      "menu_name": "Category edit",
+      "menu_url": "/Category/edit",
+      "menu_icon": "fi fi-rr-user",
+      "parent_id": 1,
+      "is_main_menu": false,
+      "is_sub_menu": true,
+      "created_at": "2024-06-10T12:00:00Z",
+      "updated_at": "2024-06-10T12:00:00Z",
+      "deleted_at": null,
+      "created_by": 1,
+      "is_active": true,
+      "deleted": false
+    }
+  },
+  {
+    "model": "blogapp.menulist",
+    "pk": 4,
+    "fields": {
+      "module_name": "Blog",
+      "menu_name": "Post list",
+      "menu_url": "/Post",
+      "menu_icon": "fi fi-rr-user",
+      "parent_id": 0,
+      "is_main_menu": true,
+      "is_sub_menu": false,
+      "created_at": "2024-06-10T12:00:00Z",
+      "updated_at": "2024-06-10T12:00:00Z",
+      "deleted_at": null,
+      "created_by": 1,
+      "is_active": true,
+      "deleted": false
+    }
+  },
+  {
+    "model": "blogapp.menulist",
+    "pk": 5,
+    "fields": {
+      "module_name": "Blog",
+      "menu_name": "Post Create",
+      "menu_url": "/Post/create",
+      "menu_icon": "fi fi-rr-user",
+      "parent_id": 0,
+      "is_main_menu": true,
+      "is_sub_menu": false,
+      "created_at": "2024-06-10T12:00:00Z",
+      "updated_at": "2024-06-10T12:00:00Z",
+      "deleted_at": null,
+      "created_by": 1,
+      "is_active": true,
+      "deleted": false
+    }
+  },
+  {
+    "model": "blogapp.menulist",
+    "pk": 6,
+    "fields": {
+      "module_name": "Blog",
+      "menu_name": "Post edit",
+      "menu_url": "/Post/edit",
+      "menu_icon": "fi fi-rr-user",
+      "parent_id": 0,
+      "is_main_menu": true,
+      "is_sub_menu": false,
+      "created_at": "2024-06-10T12:00:00Z",
+      "updated_at": "2024-06-10T12:00:00Z",
+      "deleted_at": null,
+      "created_by": 1,
+      "is_active": true,
+      "deleted": false
+    }
+  }
+  
+]
